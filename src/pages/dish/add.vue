@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 definePage({
   style: {
-    navigationStyle: 'custom',
+    navigationStyle: 'default',
     navigationBarTitleText: '菜品添加',
   },
 })
@@ -39,7 +39,7 @@ function handleChooseImage() {
       formData.value.image = res.tempFiles[0].tempFilePath
       // #endif
       // #ifndef MP-WEIXIN
-      formData.value.image = res.tempFilePaths[0]
+      formData.value.image = [res.tempFilePaths[0]]
       // #endif
     },
     fail: (err) => {

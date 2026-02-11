@@ -3,7 +3,7 @@ import { useUserStore } from '@/store/user'
 
 definePage({
   style: {
-    navigationStyle: 'custom',
+    navigationStyle: 'default',
     navigationBarTitleText: '我的',
   },
 })
@@ -53,9 +53,10 @@ function handleTargetClick() {
 </script>
 
 <template>
-  <view class="min-h-screen bg-white">
+  <view class="h-screen overflow-hidden bg-white">
+    <view class="h-[100rpx]" />
     <!-- 用户资料部分 -->
-    <view class="px-[32rpx] pt-safe" style="padding-top: calc(env(safe-area-inset-top) + 44rpx); padding-bottom: 48rpx;">
+    <view class="px-[32rpx] pb-[48rpx] pt-safe">
       <view class="flex items-center">
         <!-- 头像 -->
         <view class="relative mr-[24rpx]">
