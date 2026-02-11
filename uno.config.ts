@@ -71,7 +71,7 @@ export default defineConfig({
     },
   ],
   // 动态图标需要在这里配置，或者写在vue页面中注释掉
-  safelist: ['i-carbon-code', 'i-carbon-home', 'i-carbon-user'],
+  safelist: ['i-carbon-code', 'i-carbon-home', 'i-carbon-user', 'i-carbon-search', 'i-carbon-camera', 'i-carbon-menu', 'i-carbon-add', 'i-carbon-radio-button', 'i-carbon-chevron-right', 'i-carbon-chevron-up', 'i-carbon-chevron-down', 'i-carbon-settings', 'i-carbon-drag-horizontal', 'i-carbon-image', 'i-carbon-checkmark'],
   rules: [
     [
       'p-safe',

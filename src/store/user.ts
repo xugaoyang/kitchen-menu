@@ -10,7 +10,7 @@ const userInfoState: IUserInfoRes = {
   userId: -1,
   username: '',
   nickname: '',
-  avatar: '/static/images/default-avatar.png',
+  avatar: '/static/images/avatar.jpg',
 }
 
 export const useUserStore = defineStore(
